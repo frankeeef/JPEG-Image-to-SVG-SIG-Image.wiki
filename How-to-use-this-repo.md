@@ -1,3 +1,20 @@
+# JPEG to SVG Conversion using OpenCV and svgwrite
+
+This Python script demonstrates how to convert a JPEG image to an SVG file and make it black and white using OpenCV and svgwrite libraries.
+
+## Dependencies
+
+- cv2 (OpenCV)
+- numpy
+- svgwrite
+
+These dependencies can be installed using pip, for example:
+`pip install opencv-python numpy svgwrite`
+
+## Example
+The script can be used in the terminal, for example:
+`python main.py input.jpeg output-file`
+
 ## Functionality
 
 The `jpeg_to_svg` function takes two arguments: the path to the input JPEG file and the path to the output SVG file. 
